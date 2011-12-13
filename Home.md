@@ -1,4 +1,4 @@
-# INSTALL
+## INSTALL
 To install from cran,
 ```r
 install.package("KoNLP")
