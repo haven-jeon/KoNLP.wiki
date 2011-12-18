@@ -65,4 +65,7 @@ function for extract Nouns from sentences
 	[1] "롯데마트/N+가/J"
 
 
+### Tag information
 
+
+ 
