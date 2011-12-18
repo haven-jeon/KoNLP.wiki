@@ -3,7 +3,7 @@ This page is for showing simple example about KoNLP with some Hangul.
 ## extractNoun 
 function for extract Nouns from sentences 
 
-`
+```
 > library(KoNLP)
 요구된 패키지 rJava를 로드중입니다
 > extractNoun("롯데마트가 판매하고 있는 흑마늘 양념 치킨이 논란이 되고 있다.")
@@ -24,4 +24,4 @@ function for extract Nouns from sentences
 [5,] "이것"                                                      
 [6,] "재배포할수"                                                
 > 
-`
+```
