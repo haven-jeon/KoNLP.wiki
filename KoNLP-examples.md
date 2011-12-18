@@ -70,4 +70,4 @@ refer KAIST tag set.
 
 ![KAIST_tags](http://dl.dropbox.com/u/8686172/KAIST_tags.png) 
 
- 
+original documentation was taken from [Hannanum reference manual](http://semanticweb.kaist.ac.kr/home/index.php/HanNanum). 
