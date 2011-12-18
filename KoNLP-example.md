@@ -4,7 +4,7 @@ This page is for showing simple example about KoNLP with some Hangul.
 function for extract Nouns from sentences 
 
 ### examples
-```r
+
 > extractNoun("롯데마트가 판매하고 있는 흑마늘 양념 치킨이 논란이 되고 있다.")
 [1] "롯데마트" "판매"     "흑마늘"   "양념"     "치킨"     "논란"
 > sapply(c("R은 free 소프트웨어이고, [완전하게 무보증]입니다.", "일정한 조건에 따르면, 자유롭게 이것을 재배포할수가 있습니다."), extractNoun)
@@ -22,4 +22,4 @@ function for extract Nouns from sentences
 [4,] "자유"                                                      
 [5,] "이것"                                                      
 [6,] "재배포할수"      
-```
+
