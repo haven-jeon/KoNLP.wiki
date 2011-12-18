@@ -1,0 +1,3 @@
+This page is for showing simple example about KoNLP with some Hangul.
+
+ 
