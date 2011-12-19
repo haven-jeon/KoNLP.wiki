@@ -1,7 +1,8 @@
 This page is for showing simple example about KoNLP with some Hangul.
 
 ## extractNoun 
-function for extract Nouns from sentences 
+function for extract Nouns from sentences.
+Internally, runs pos tagger and only select Noun from set.
 
 
     > library(KoNLP)
