@@ -104,7 +104,7 @@ This is similar with SimplePos09 but using somewhat detail tag set.
 
 
 
-### Tag information
+## Tag information
 Mindmap of KAIST tag set .
 
 ![KAIST_tags](http://dl.dropbox.com/u/8686172/KAIST_tags.png) 
@@ -113,7 +113,7 @@ _will provide English version of tag set as soon as possible_
 original documentation was taken from [Hannanum reference manual](http://semanticweb.kaist.ac.kr/home/index.php/HanNanum). 
 
 
-### convertHangulStringToJamos
+## convertHangulStringToJamos
 convert Hangul string to Jamo(Korean alphabet) string. return will be char vector with each syllable.
 
 	> convertHangulStringToJamos("R는 많은 공헌자에의한 공동 프로젝트입니다")
