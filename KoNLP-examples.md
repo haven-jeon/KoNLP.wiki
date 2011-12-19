@@ -26,7 +26,7 @@ function for extract Nouns from sentences
 
 
 ## SimplePos09 
-
+This function returns pos tagged terms using KAIST tag set only using 9 main tags.
 
 
 	> pos <- SimplePos09("롯데마트가 판매하고 있는 흑마늘 양념 치킨이 논란이 되고 있다.")
@@ -63,6 +63,45 @@ function for extract Nouns from sentences
 
 	> pos$롯데마트가
 	[1] "롯데마트/N+가/J"
+
+
+## SimplePos22
+This is similar with SimplePos09 but using somewhat detail tag set. 
+
+	> SimplePos22("롯데마트가 판매하고 있는 흑마늘 양념 치킨이 논란이 되고 있다.")
+	$롯데마트가
+	[1] "롯데마트/NC+가/JC"
+
+	$판매하고
+	[1] "판매/NC+하고/JC"
+
+	$있는
+	[1] "있/PX+는/ET"
+
+	$흑마늘
+	[1] "흑마늘/NC"
+
+	$양념
+	[1] "양념/NC"
+
+	$치킨이
+	[1] "치킨/NC+이/JC"
+
+	$논란이
+	[1] "논란/NC+이/JC"
+
+	$되고
+	[1] "되/PV+고/EC"
+
+	$있다
+	[1] "있/PX+다/EF"
+
+	$.
+	[1] "./SF"
+
+
+
+
 
 
 ### Tag information
