@@ -108,5 +108,6 @@ This is similar with SimplePos09 but using somewhat detail tag set.
 Mindmap of KAIST tag set .
 
 ![KAIST_tags](http://dl.dropbox.com/u/8686172/KAIST_tags.png) 
+_will provide English version of tag set as soon as possible_
 
 original documentation was taken from [Hannanum reference manual](http://semanticweb.kaist.ac.kr/home/index.php/HanNanum). 
