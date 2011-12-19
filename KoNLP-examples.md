@@ -66,7 +66,7 @@ This function returns pos tagged terms using KAIST tag set only using 9 main tag
 
 
 ## SimplePos22
-This is similar with SimplePos09 but using somewhat detail tag set. 
+This is similar with SimplePos09 but using somewhat detail 22 tag set. 
 
 	> SimplePos22("롯데마트가 판매하고 있는 흑마늘 양념 치킨이 논란이 되고 있다.")
 	$롯데마트가
@@ -101,6 +101,46 @@ This is similar with SimplePos09 but using somewhat detail tag set.
 
 
 
+## MorphAnalyzer
+show morph analysis result.
+
+	> MorphAnalyzer("롯데마트가 판매하고 있는 흑마늘 양념 치킨이 논란이 되고 있다.")
+	$롯데마트가
+	[1] "롯데마트/ncn+가/jcc" "롯데마트/ncn+가/jcs" "롯데마트가/ncn"     
+	[4] "롯데마트/nqq+가/jcc" "롯데마트/nqq+가/jcs" "롯데마트가/nqq"     
+
+	$판매하고
+	[1] "판매/ncpa+하고/jcj"             "판매/ncpa+하고/jct"            
+	[3] "판매/ncpa+하/xsva+고/ecc"       "판매/ncpa+하/xsva+고/ecs"      
+	[5] "판매/ncpa+하/xsva+고/ecx"       "판매/ncpa+하/xsva+어/ef+고/jcr"
+
+	$있는
+	[1] "있/paa+는/etm" "있/px+는/etm" 
+
+	$흑마늘
+	[1] "흑마늘/ncn" "흑마늘/nqq"
+
+	$양념
+	[1] "양념/ncn"
+
+	$치킨이
+	[1] "치킨/ncn+이/jcc" "치킨/ncn+이/jcs" "치킨/ncn+이/ncn"
+
+	$논란이
+	[1] "논란/ncpa+이/jcc" "논란/ncpa+이/jcs" "논란/ncpa+이/ncn"
+
+	$되고
+	 [1] "되/nbu+고/jcj"       "되/nbu+이/jp+고/ecc" "되/nbu+이/jp+고/ecs"
+	 [4] "되/nbu+이/jp+고/ecx" "되/paa+고/ecc"       "되/paa+고/ecs"      
+	 [7] "되/paa+고/ecx"       "되/pvg+고/ecc"       "되/pvg+고/ecs"      
+	[10] "되/pvg+고/ecx"       "되/px+고/ecc"        "되/px+고/ecs"       
+	[13] "되/px+고/ecx"       
+
+	$있다
+	[1] "있/paa+다/ef" "있/px+다/ef" 
+
+	$.
+	[1] "./sf" "./sy"
 
 
 
