@@ -111,3 +111,27 @@ Mindmap of KAIST tag set .
 _will provide English version of tag set as soon as possible_
 
 original documentation was taken from [Hannanum reference manual](http://semanticweb.kaist.ac.kr/home/index.php/HanNanum). 
+
+
+### convertHangulStringToJamos
+convert Hangul string to Jamo(Korean alphabet) string. return will be char vector with each syllable.
+
+	> convertHangulStringToJamos("R는 많은 공헌자에의한 공동 프로젝트입니다")
+	 [1] "R"      "ㄴㅡㄴ" " "      "ㅁㅏㄶ" "ㅇㅡㄴ" " "      "ㄱㅗㅇ" "ㅎㅓㄴ"
+	 [9] "ㅈㅏ"   "ㅇㅔ"   "ㅇㅢ"   "ㅎㅏㄴ" " "      "ㄱㅗㅇ" "ㄷㅗㅇ" " "     
+	[17] "ㅍㅡ"   "ㄹㅗ"   "ㅈㅔㄱ" "ㅌㅡ"   "ㅇㅣㅂ" "ㄴㅣ"   "ㄷㅏ" 
+
+### convertHangulStringToKeyStrokes
+Hangul string to keyboard strokes(2-bul). 
+Strokes char will be full-width ascii character.
+
+	> convertHangulStringToKeyStrokes("R는 많은 공헌자에의한 공동 프로젝트입니다")
+	 [1] "R"        "ｓｍｓ"   " "        "ａｋｓｇ" "ｄｍｓ"   " "       
+	 [7] "ｒｈｄ"   "ｇｊｓ"   "ｗｋ"     "ｄｐ"     "ｄｍｌ"   "ｇｋｓ"  
+	[13] " "        "ｒｈｄ"   "ｅｈｄ"   " "        "ｖｍ"     "ｆｈ"    
+	[19] "ｗｐｒ"   "ｘｍ"     "ｄｌｑ"   "ｓｌ"     "ｅｋ"
+
+
+
+
+
