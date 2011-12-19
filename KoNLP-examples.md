@@ -66,7 +66,7 @@ function for extract Nouns from sentences
 
 
 ### Tag information
-refer KAIST tag set.
+Mindmap of KAIST tag set .
 
 ![KAIST_tags](http://dl.dropbox.com/u/8686172/KAIST_tags.png) 
 
