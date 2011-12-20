@@ -1,7 +1,7 @@
 ## INSTALL
 To install from cran,
 ```r
-install.package("KoNLP")
+install.packages("KoNLP")
 ```
 
 or from github
