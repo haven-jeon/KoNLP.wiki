@@ -173,6 +173,30 @@ Strokes char will be full-width ascii character.
 	[19] "ｗｐｒ"   "ｘｍ"     "ｄｌｑ"   "ｓｌ"     "ｅｋ"
 
 
+## Wordcloud example
+Example will draw wordcloud after analyze Korean famous novel named "광장_최인훈"(can't include novel cause copyright, but you can find other good txt files).
+1. read txt file.
+2. parse using extractNoun().
+3. draw wordcloud with word frequency 
+
+	library(KoNLP)
+	library(RColorBrewer)
+	library(wordcloud)
+
+	f <- file("광장_최인훈.txt", blocking=F)
+	txtLines <- readLines(f)
+	nouns <- sapply(txtLines, extractNoun, USE.NAMES=F)
+	close(f)
+
+	wordcount <- table(unlist(nouns))
+	pal <- brewer.pal(12,"Set3")
+	pal <- pal[-c(1:2)]
+	wordcloud(names(wordcount),freq=wordcount,scale=c(6,0.3),min.freq=25,
+			  random.order=T,rot.per=.1,colors=pal)
 
 
+
+Results will be...
+
+![wordcloud](http://dl.dropbox.com/u/8686172/wordcloud.png)
 
