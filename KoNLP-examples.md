@@ -200,3 +200,4 @@ Results will be...
 
 ![wordcloud](http://dl.dropbox.com/u/8686172/wordcloud.png)
 
+You can see Korean R meetup video in [here](http://youtu.be/5KsDX0278Js). 
