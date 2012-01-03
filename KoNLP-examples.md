@@ -162,7 +162,7 @@ convert Hangul string to Jamo(Korean alphabet) string. return will be char vecto
 	 [9] "ㅈㅏ"   "ㅇㅔ"   "ㅇㅢ"   "ㅎㅏㄴ" " "      "ㄱㅗㅇ" "ㄷㅗㅇ" " "     
 	[17] "ㅍㅡ"   "ㄹㅗ"   "ㅈㅔㄱ" "ㅌㅡ"   "ㅇㅣㅂ" "ㄴㅣ"   "ㄷㅏ" 
 
-### convertHangulStringToKeyStrokes
+## convertHangulStringToKeyStrokes
 Hangul string to keyboard strokes(2-bul). 
 Strokes char will be full-width ascii character.
 
@@ -171,6 +171,19 @@ Strokes char will be full-width ascii character.
 	 [7] "ｒｈｄ"   "ｇｊｓ"   "ｗｋ"     "ｄｐ"     "ｄｍｌ"   "ｇｋｓ"  
 	[13] " "        "ｒｈｄ"   "ｅｈｄ"   " "        "ｖｍ"     "ｆｈ"    
 	[19] "ｗｐｒ"   "ｘｍ"     "ｄｌｑ"   "ｓｌ"     "ｅｋ"
+
+
+## HangulAutomata
+Convert from Jamo(or keystroke) sequences to Hangul syllables.
+
+      > str <- convertHangulStringToJamos("배포 조건의 상세한것에 대해서는 'license()' 또는 'licence()' 라고 입력해주십시오")
+      > str2 <-paste(str, collapse="")
+      > str2
+      [1] "ㅂㅐㅍㅗ ㅈㅗㄱㅓㄴㅇㅢ ㅅㅏㅇㅅㅔㅎㅏㄴㄱㅓㅅㅇㅔ ㄷㅐㅎㅐㅅㅓㄴㅡㄴ 'license()' ㄸㅗㄴㅡㄴ 'licence()' ㄹㅏㄱㅗ ㅇㅣㅂㄹㅕㄱㅎㅐㅈㅜㅅㅣㅂㅅㅣㅇㅗ"
+      > HangulAutomata(str2)
+      [1] "배포 조건의 상세한것에 대해서는 'license()' 또는 'licence()' 라고 입력해주십시오"
+ 
+
 
 
 ## Wordcloud example
