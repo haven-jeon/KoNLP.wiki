@@ -183,8 +183,7 @@ Convert from Jamo(or keystroke) sequences to Hangul syllables.
       > HangulAutomata(str2)
       [1] "배포 조건의 상세한것에 대해서는 'license()' 또는 'licence()' 라고 입력해주십시오"
  
-
-
+![wordcloud](http://dl.dropbox.com/u/8686172/wordcloud.png)
 
 ## Wordcloud example
 Example will draw wordcloud after analyze Korean famous novel named "광장_최인훈"(can't include novel cause copyright, but you can find other good txt files).
@@ -344,7 +343,5 @@ for(i in 1:k){
 
 
 
-
-![wordcloud](http://dl.dropbox.com/u/8686172/wordcloud.png)
 
 You can see Korean R meetup video in [here](http://youtu.be/5KsDX0278Js). 
