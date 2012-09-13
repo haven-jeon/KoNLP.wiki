@@ -1,5 +1,6 @@
 This page is for showing simple example about KoNLP with some Hangul.
 
+# Introduction to API
 ## extractNoun 
 function for extract Nouns from sentences.
 Internally, runs pos tagger and only select Noun from set.
@@ -183,6 +184,8 @@ Convert from Jamo(or keystroke) sequences to Hangul syllables.
       > HangulAutomata(str2)
       [1] "배포 조건의 상세한것에 대해서는 'license()' 또는 'licence()' 라고 입력해주십시오"
  
+# Examples
+
 ## Wordcloud example
 Example will draw wordcloud after analyze Korean famous novel named "광장_최인훈"(can't include novel cause copyright, but you can find other good txt files).
 1. read txt file.
