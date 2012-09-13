@@ -184,6 +184,25 @@ Convert from Jamo(or keystroke) sequences to Hangul syllables.
       > HangulAutomata(str2)
       [1] "배포 조건의 상세한것에 대해서는 'license()' 또는 'licence()' 라고 입력해주십시오"
  
+
+## useSejongDic(), useSystemDic()
+
+change to Sejong dictionary or System dictionary.
+
+```{R}
+useSystemDic()
+extractNoun("성긴털제비꽃은 너무 예쁘다.")
+SimplePos09("성긴털제비꽃은 너무 예쁘다.")
+SimplePos22("성긴털제비꽃은 너무 예쁘다.")
+MorphAnalyzer("성긴털제비꽃은 너무 예쁘다.")
+ 
+useSejongDic()
+extractNoun("성긴털제비꽃은 너무 예쁘다.")
+SimplePos09("성긴털제비꽃은 너무 예쁘다.")
+SimplePos22("성긴털제비꽃은 너무 예쁘다.")
+MorphAnalyzer("성긴털제비꽃은 너무 예쁘다.")
+```
+
 # Examples
 
 ## Wordcloud example
