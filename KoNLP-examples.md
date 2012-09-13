@@ -341,6 +341,8 @@ for(i in 1:k){
 }
 ```
 
+![dendrogram](https://dl.dropbox.com/u/8686172/dendrogram_samsung.png)
+
 
 
 
