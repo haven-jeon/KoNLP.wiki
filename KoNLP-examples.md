@@ -185,7 +185,7 @@ Convert from Jamo(or keystroke) sequences to Hangul syllables.
       [1] "배포 조건의 상세한것에 대해서는 'license()' 또는 'licence()' 라고 입력해주십시오"
  
 
-## useSejongDic(), useSystemDic()
+## useSejongDic, useSystemDic
 
 change to Sejong dictionary or System dictionary.
 
@@ -201,6 +201,24 @@ extractNoun("성긴털제비꽃은 너무 예쁘다.")
 SimplePos09("성긴털제비꽃은 너무 예쁘다.")
 SimplePos22("성긴털제비꽃은 너무 예쁘다.")
 MorphAnalyzer("성긴털제비꽃은 너무 예쁘다.")
+```
+
+##  mergeUserDic
+
+Function can be usually used for appending new terms to user dictionary.
+
+```{R}
+useSystemDic()
+# Backup was just finished!
+# 13 words were added to dic_user.txt.
+mergeUserDic(data.frame("삼성전자", "ncn"))
+# 1 words were added to dic_user.txt.
+extractNoun("삼성전자에서는 아이폰에 대항할 무기를 준비하고 있다.")
+# [1] "삼성전자" "아이폰에" "대항"     "무기"     "준비"    
+mergeUserDic(data.frame("아이폰", "ncn"))
+# 1 words were added to dic_user.txt.
+extractNoun("삼성전자에서는 아이폰에 대항할 무기를 준비하고 있다.")
+# [1] "삼성전자" "아이폰"   "대항"     "무기"     "준비" 
 ```
 
 # Examples
